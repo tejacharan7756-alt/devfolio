@@ -23,8 +23,8 @@ It showcases my introduction, projects and contact informtion.
 3. Open index.html using Live Server.
 
 ## Live Website
-Coming soon 
+[Visit My Portfolio](https://tejacharan7756-alt.github.io/devfolio/)
 
 ## Author
 Teja Charan Kumar 
-SRM University AP
+SRM University APc
